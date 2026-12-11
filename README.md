@@ -81,7 +81,10 @@ Each site has its own repo, named `chrisquek.my-<subdomain>`, and its own Cloudf
 |------|---------|--------|
 | Hub (this repo) | chrisquek.my | Live |
 | MyBizTools | mybiztools.chrisquek.my | Live, work in progress |
+| KomunitiPDF | komunitipdf.chrisquek.my | Live |
 | GuanoAirTer | guanoairter.chrisquek.my | Live, beta |
+| Infobanjir | infobanjir.chrisquek.my | Live |
+| MyEduStats | myedustats.chrisquek.my | Live, work in progress |
 | Blog ("The SIGSEGV Log") | blog.chrisquek.my | Live |
 | Resume | resume.chrisquek.my | Live, not linked from the hub |
 
